@@ -1,0 +1,12 @@
+name: ml-1m
+raw_dir: data/raw/ml-1m
+out_dir: data/processed/ml-1m
+files:
+  ml-1m.zip: https://files.grouplens.org/datasets/movielens/ml-1m.zip
+seed: 42
+val_quantile: 0.8    # global time cutoffs, as quantiles of interaction time
+test_quantile: 0.9
+n_candidates: 100
+max_history: 50      # most recent items stored per request
+max_requests_per_segment: 5000
+simulate_short_histories: true   # every user has 20+ ratings, so cold/sparse are truncated

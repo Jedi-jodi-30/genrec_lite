@@ -1,0 +1,1163 @@
+{
+ "started": "2026-12-21T22:01:00",
+ "model": "llama3.2:3b",
+ "ollama": "0.40.24",
+ "on_mains_power": true,
+ "gpu_before": "NVIDIA GeForce RTX 5050 Laptop GPU, 591.44, 0 MiB, 12.01 W, 0 MHz, 46, P0",
+ "budget_ms": 100,
+ "sizes": [
+  {
+   "candidates": 100,
+   "requests": 30,
+   "tokens_mean": 1599.6,
+   "p50_ms": 500.9691002778709,
+   "p95_ms": 554.8143750987947,
+   "prefill_p50_ms": 333.3185,
+   "gpu_after": "NVIDIA GeForce RTX 5050 Laptop GPU, 591.44, 2540 MiB, 49.91 W, 1162 MHz, 62, P4",
+   "raw": [
+    {
+     "wall_ms": 450.4313003271818,
+     "prefill_ms": 329.037,
+     "tokens": 1609,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 437.62960005551577,
+     "prefill_ms": 329.101,
+     "tokens": 1595,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 526.4301998540759,
+     "prefill_ms": 327.501,
+     "tokens": 1599,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 495.39260007441044,
+     "prefill_ms": 326.964,
+     "tokens": 1586,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 461.0829995945096,
+     "prefill_ms": 328.853,
+     "tokens": 1604,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 519.0452998504043,
+     "prefill_ms": 332.418,
+     "tokens": 1605,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 468.1782005354762,
+     "prefill_ms": 336.952,
+     "tokens": 1592,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 474.32699985802174,
+     "prefill_ms": 329.901,
+     "tokens": 1605,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 445.5682002007961,
+     "prefill_ms": 328.739,
+     "tokens": 1595,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 510.87759993970394,
+     "prefill_ms": 328.733,
+     "tokens": 1601,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 478.2881001010537,
+     "prefill_ms": 327.821,
+     "tokens": 1604,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 513.8088995590806,
+     "prefill_ms": 328.096,
+     "tokens": 1596,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 499.7105002403259,
+     "prefill_ms": 326.439,
+     "tokens": 1598,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 470.05270048975945,
+     "prefill_ms": 327.668,
+     "tokens": 1597,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 502.22770031541586,
+     "prefill_ms": 333.254,
+     "tokens": 1611,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 520.5341996625066,
+     "prefill_ms": 330.265,
+     "tokens": 1602,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 463.2363999262452,
+     "prefill_ms": 333.383,
+     "tokens": 1590,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 578.257099725306,
+     "prefill_ms": 339.202,
+     "tokens": 1606,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 519.3766001611948,
+     "prefill_ms": 348.529,
+     "tokens": 1597,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 516.6325001046062,
+     "prefill_ms": 338.67,
+     "tokens": 1593,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 485.3846998885274,
+     "prefill_ms": 338.501,
+     "tokens": 1603,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 531.1116995289922,
+     "prefill_ms": 340.966,
+     "tokens": 1592,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 541.7197002097964,
+     "prefill_ms": 352.67,
+     "tokens": 1592,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 489.7485999390483,
+     "prefill_ms": 339.182,
+     "tokens": 1604,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 497.22770042717457,
+     "prefill_ms": 334.558,
+     "tokens": 1603,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 535.864400677383,
+     "prefill_ms": 351.733,
+     "tokens": 1605,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 484.69819966703653,
+     "prefill_ms": 348.645,
+     "tokens": 1592,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 524.8966002836823,
+     "prefill_ms": 346.574,
+     "tokens": 1602,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 528.002199716866,
+     "prefill_ms": 349.591,
+     "tokens": 1615,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 565.5282000079751,
+     "prefill_ms": 347.499,
+     "tokens": 1595,
+     "cached_tokens": 5
+    }
+   ],
+   "within_budget": false
+  },
+  {
+   "candidates": 30,
+   "requests": 71,
+   "tokens_mean": 654.4366197183099,
+   "p50_ms": 205.45780006796122,
+   "p95_ms": 253.18350037559867,
+   "prefill_p50_ms": 148.207,
+   "gpu_after": "NVIDIA GeForce RTX 5050 Laptop GPU, 591.44, 2542 MiB, 54.74 W, 1695 MHz, 63, P4",
+   "raw": [
+    {
+     "wall_ms": 256.34010042995214,
+     "prefill_ms": 150.639,
+     "tokens": 666,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 229.3933993205428,
+     "prefill_ms": 153.506,
+     "tokens": 650,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 228.2979004085064,
+     "prefill_ms": 152.979,
+     "tokens": 661,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 253.27680073678493,
+     "prefill_ms": 164.604,
+     "tokens": 651,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 221.5547999367118,
+     "prefill_ms": 149.662,
+     "tokens": 651,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 226.01330000907183,
+     "prefill_ms": 149.473,
+     "tokens": 650,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 236.07479967176914,
+     "prefill_ms": 155.76,
+     "tokens": 652,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 198.74920044094324,
+     "prefill_ms": 150.818,
+     "tokens": 653,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 195.51029987633228,
+     "prefill_ms": 150.378,
+     "tokens": 656,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 188.9714002609253,
+     "prefill_ms": 143.281,
+     "tokens": 658,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 199.24610015004873,
+     "prefill_ms": 145.514,
+     "tokens": 654,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 195.73849998414516,
+     "prefill_ms": 139.149,
+     "tokens": 648,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 201.61009952425957,
+     "prefill_ms": 140.186,
+     "tokens": 660,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 205.45780006796122,
+     "prefill_ms": 157.987,
+     "tokens": 653,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 196.06939982622862,
+     "prefill_ms": 148.349,
+     "tokens": 652,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 191.4091994985938,
+     "prefill_ms": 143.085,
+     "tokens": 660,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 232.94660076498985,
+     "prefill_ms": 141.203,
+     "tokens": 652,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 202.13590003550053,
+     "prefill_ms": 149.882,
+     "tokens": 652,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 206.31100051105022,
+     "prefill_ms": 151.226,
+     "tokens": 652,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 238.93550038337708,
+     "prefill_ms": 153.056,
+     "tokens": 661,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 205.1182994619012,
+     "prefill_ms": 145.728,
+     "tokens": 660,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 207.18750078231096,
+     "prefill_ms": 152.951,
+     "tokens": 651,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 201.12190023064613,
+     "prefill_ms": 147.609,
+     "tokens": 662,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 215.11270012706518,
+     "prefill_ms": 145.889,
+     "tokens": 655,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 222.77910076081753,
+     "prefill_ms": 171.838,
+     "tokens": 659,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 197.52690009772778,
+     "prefill_ms": 150.621,
+     "tokens": 651,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 279.9992999061942,
+     "prefill_ms": 146.799,
+     "tokens": 653,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 248.18900041282177,
+     "prefill_ms": 142.834,
+     "tokens": 655,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 258.5297003388405,
+     "prefill_ms": 164.271,
+     "tokens": 654,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 253.0902000144124,
+     "prefill_ms": 152.425,
+     "tokens": 649,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 235.55679991841316,
+     "prefill_ms": 144.165,
+     "tokens": 650,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 210.62989998608828,
+     "prefill_ms": 145.491,
+     "tokens": 650,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 197.45550025254488,
+     "prefill_ms": 145.717,
+     "tokens": 659,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 190.5289003625512,
+     "prefill_ms": 139.121,
+     "tokens": 655,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 219.5479003712535,
+     "prefill_ms": 169.219,
+     "tokens": 663,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 196.96009997278452,
+     "prefill_ms": 143.074,
+     "tokens": 652,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 193.8836993649602,
+     "prefill_ms": 141.603,
+     "tokens": 646,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 197.0244999974966,
+     "prefill_ms": 142.803,
+     "tokens": 653,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 190.43490011245012,
+     "prefill_ms": 138.658,
+     "tokens": 663,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 204.52649984508753,
+     "prefill_ms": 156.892,
+     "tokens": 652,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 193.23019962757826,
+     "prefill_ms": 143.777,
+     "tokens": 648,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 185.08180044591427,
+     "prefill_ms": 140.082,
+     "tokens": 656,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 199.49280004948378,
+     "prefill_ms": 146.708,
+     "tokens": 651,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 206.45170006901026,
+     "prefill_ms": 154.552,
+     "tokens": 653,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 188.00960015505552,
+     "prefill_ms": 140.953,
+     "tokens": 649,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 187.2554998844862,
+     "prefill_ms": 139.303,
+     "tokens": 656,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 194.47260070592165,
+     "prefill_ms": 144.861,
+     "tokens": 655,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 210.13709995895624,
+     "prefill_ms": 158.214,
+     "tokens": 653,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 214.8345997557044,
+     "prefill_ms": 144.165,
+     "tokens": 658,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 196.80200051516294,
+     "prefill_ms": 147.406,
+     "tokens": 657,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 206.29219990223646,
+     "prefill_ms": 152.75,
+     "tokens": 653,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 211.24260034412146,
+     "prefill_ms": 152.458,
+     "tokens": 660,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 221.40399925410748,
+     "prefill_ms": 152.159,
+     "tokens": 658,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 221.80959954857826,
+     "prefill_ms": 141.515,
+     "tokens": 659,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 201.83929987251759,
+     "prefill_ms": 146.674,
+     "tokens": 651,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 233.41429978609085,
+     "prefill_ms": 148.864,
+     "tokens": 667,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 190.1885000988841,
+     "prefill_ms": 140.31,
+     "tokens": 656,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 221.40899952501059,
+     "prefill_ms": 141.248,
+     "tokens": 657,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 201.69540029019117,
+     "prefill_ms": 148.207,
+     "tokens": 650,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 199.34509973973036,
+     "prefill_ms": 152.062,
+     "tokens": 658,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 219.1894007846713,
+     "prefill_ms": 145.531,
+     "tokens": 648,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 190.493899397552,
+     "prefill_ms": 143.976,
+     "tokens": 652,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 246.83700036257505,
+     "prefill_ms": 174.79,
+     "tokens": 653,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 201.18789933621883,
+     "prefill_ms": 150.323,
+     "tokens": 651,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 225.10530054569244,
+     "prefill_ms": 161.804,
+     "tokens": 651,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 192.86439940333366,
+     "prefill_ms": 145.866,
+     "tokens": 656,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 215.24519938975573,
+     "prefill_ms": 153.582,
+     "tokens": 659,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 199.23690054565668,
+     "prefill_ms": 149.324,
+     "tokens": 649,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 204.70880065113306,
+     "prefill_ms": 158.185,
+     "tokens": 659,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 210.86780074983835,
+     "prefill_ms": 148.075,
+     "tokens": 649,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 223.23979996144772,
+     "prefill_ms": 156.909,
+     "tokens": 649,
+     "cached_tokens": 5
+    }
+   ],
+   "within_budget": false
+  },
+  {
+   "candidates": 20,
+   "requests": 85,
+   "tokens_mean": 518.6,
+   "p50_ms": 173.3585000038147,
+   "p95_ms": 209.22425966709852,
+   "prefill_p50_ms": 121.637,
+   "gpu_after": "NVIDIA GeForce RTX 5050 Laptop GPU, 591.44, 2542 MiB, 19.99 W, 1642 MHz, 64, P4",
+   "raw": [
+    {
+     "wall_ms": 234.1631008312106,
+     "prefill_ms": 161.326,
+     "tokens": 521,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 162.95040026307106,
+     "prefill_ms": 111.935,
+     "tokens": 518,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 159.2668006196618,
+     "prefill_ms": 111.298,
+     "tokens": 516,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 181.34089931845665,
+     "prefill_ms": 117.957,
+     "tokens": 511,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 201.1812999844551,
+     "prefill_ms": 161.936,
+     "tokens": 520,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 179.48380019515753,
+     "prefill_ms": 131.334,
+     "tokens": 514,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 187.2987002134323,
+     "prefill_ms": 121.385,
+     "tokens": 511,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 170.95200065523386,
+     "prefill_ms": 123.757,
+     "tokens": 529,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 163.8238001614809,
+     "prefill_ms": 117.666,
+     "tokens": 520,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 193.88520065695047,
+     "prefill_ms": 123.768,
+     "tokens": 525,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 158.60809944570065,
+     "prefill_ms": 115.098,
+     "tokens": 518,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 165.3868993744254,
+     "prefill_ms": 116.209,
+     "tokens": 524,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 178.38640045374632,
+     "prefill_ms": 131.175999,
+     "tokens": 526,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 171.95750027894974,
+     "prefill_ms": 130.357,
+     "tokens": 522,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 167.3636008054018,
+     "prefill_ms": 125.904,
+     "tokens": 520,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 164.5288998261094,
+     "prefill_ms": 118.352,
+     "tokens": 521,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 160.93620005995035,
+     "prefill_ms": 119.184,
+     "tokens": 518,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 162.4141000211239,
+     "prefill_ms": 117.494,
+     "tokens": 516,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 158.7131004780531,
+     "prefill_ms": 118.747,
+     "tokens": 511,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 172.2103003412485,
+     "prefill_ms": 127.557,
+     "tokens": 525,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 206.0798006132245,
+     "prefill_ms": 136.488,
+     "tokens": 519,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 218.7192002311349,
+     "prefill_ms": 173.508,
+     "tokens": 519,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 209.61369946599007,
+     "prefill_ms": 145.01,
+     "tokens": 520,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 187.07270082086325,
+     "prefill_ms": 126.803,
+     "tokens": 520,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 206.71810023486614,
+     "prefill_ms": 128.846,
+     "tokens": 518,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 237.5432001426816,
+     "prefill_ms": 137.862,
+     "tokens": 528,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 168.47890056669712,
+     "prefill_ms": 114.979,
+     "tokens": 513,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 181.7084001377225,
+     "prefill_ms": 129.580999,
+     "tokens": 511,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 167.10350010544062,
+     "prefill_ms": 120.081,
+     "tokens": 521,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 210.83850041031837,
+     "prefill_ms": 124.424,
+     "tokens": 513,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 178.4095000475645,
+     "prefill_ms": 125.196,
+     "tokens": 513,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 181.00949935615063,
+     "prefill_ms": 112.498,
+     "tokens": 516,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 186.654900200665,
+     "prefill_ms": 126.541,
+     "tokens": 518,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 207.66650047153234,
+     "prefill_ms": 117.852,
+     "tokens": 515,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 170.23850046098232,
+     "prefill_ms": 115.835,
+     "tokens": 515,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 149.21730011701584,
+     "prefill_ms": 110.777,
+     "tokens": 511,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 175.1450002193451,
+     "prefill_ms": 125.011,
+     "tokens": 518,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 181.9428000599146,
+     "prefill_ms": 138.875,
+     "tokens": 522,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 147.81409967690706,
+     "prefill_ms": 105.976,
+     "tokens": 517,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 173.21870010346174,
+     "prefill_ms": 121.81,
+     "tokens": 523,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 176.59799940884113,
+     "prefill_ms": 125.069,
+     "tokens": 522,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 172.66280017793179,
+     "prefill_ms": 120.264,
+     "tokens": 517,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 169.31779962033033,
+     "prefill_ms": 115.353,
+     "tokens": 517,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 170.7632001489401,
+     "prefill_ms": 116.729,
+     "tokens": 515,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 173.3585000038147,
+     "prefill_ms": 128.032,
+     "tokens": 523,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 198.4783997759223,
+     "prefill_ms": 149.086,
+     "tokens": 518,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 179.57620043307543,
+     "prefill_ms": 137.184,
+     "tokens": 521,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 168.63750014454126,
+     "prefill_ms": 124.174,
+     "tokens": 518,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 184.09510049968958,
+     "prefill_ms": 126.292,
+     "tokens": 519,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 173.39350003749132,
+     "prefill_ms": 121.016,
+     "tokens": 523,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 162.17099968343973,
+     "prefill_ms": 118.162,
+     "tokens": 520,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 169.77159958332777,
+     "prefill_ms": 121.637,
+     "tokens": 520,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 172.2392002120614,
+     "prefill_ms": 125.203,
+     "tokens": 528,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 154.41379975527525,
+     "prefill_ms": 109.291,
+     "tokens": 517,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 178.54699958115816,
+     "prefill_ms": 128.687,
+     "tokens": 519,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 168.76550018787384,
+     "prefill_ms": 121.499,
+     "tokens": 525,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 167.5746999680996,
+     "prefill_ms": 116.437,
+     "tokens": 516,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 178.6801004782319,
+     "prefill_ms": 127.173,
+     "tokens": 513,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 169.78880017995834,
+     "prefill_ms": 117.753,
+     "tokens": 516,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 162.18690015375614,
+     "prefill_ms": 116.417,
+     "tokens": 523,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 177.11140029132366,
+     "prefill_ms": 110.431,
+     "tokens": 517,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 175.21509993821383,
+     "prefill_ms": 122.445,
+     "tokens": 516,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 166.04449972510338,
+     "prefill_ms": 117.499,
+     "tokens": 510,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 173.36250003427267,
+     "prefill_ms": 127.174,
+     "tokens": 520,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 167.15209931135178,
+     "prefill_ms": 121.221,
+     "tokens": 522,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 176.35300010442734,
+     "prefill_ms": 121.736,
+     "tokens": 527,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 159.35360081493855,
+     "prefill_ms": 109.583,
+     "tokens": 517,
+     "cached_tokens": 6
+    },
+    {
+     "wall_ms": 191.24219939112663,
+     "prefill_ms": 145.396,
+     "tokens": 520,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 165.02940002828836,
+     "prefill_ms": 116.412,
+     "tokens": 508,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 190.31269941478968,
+     "prefill_ms": 141.027,
+     "tokens": 525,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 167.00039990246296,
+     "prefill_ms": 109.522,
+     "tokens": 514,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 177.43439972400665,
+     "prefill_ms": 124.738,
+     "tokens": 524,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 174.41909946501255,
+     "prefill_ms": 117.228,
+     "tokens": 518,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 168.64330042153597,
+     "prefill_ms": 112.289,
+     "tokens": 517,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 183.0760007724166,
+     "prefill_ms": 131.806999,
+     "tokens": 521,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 194.34219971299171,
+     "prefill_ms": 136.034,
+     "tokens": 517,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 162.59489953517914,
+     "prefill_ms": 111.372,
+     "tokens": 519,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 185.09600032120943,
+     "prefill_ms": 118.608,
+     "tokens": 520,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 168.21329947561026,
+     "prefill_ms": 126.559,
+     "tokens": 520,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 176.43009964376688,
+     "prefill_ms": 130.84,
+     "tokens": 525,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 182.39939957857132,
+     "prefill_ms": 107.689,
+     "tokens": 514,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 172.18780051916838,
+     "prefill_ms": 118.238,
+     "tokens": 515,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 162.13969979435205,
+     "prefill_ms": 113.949,
+     "tokens": 517,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 159.88530032336712,
+     "prefill_ms": 116.32,
+     "tokens": 519,
+     "cached_tokens": 5
+    },
+    {
+     "wall_ms": 180.35389948636293,
+     "prefill_ms": 129.267,
+     "tokens": 513,
+     "cached_tokens": 5
+    }
+   ],
+   "within_budget": false
+  }
+ ],
+ "first_request_ms": 8521.989500150084
+}

@@ -1,0 +1,6 @@
+warmup 20 [5901, 213]
+cands=20 n=40 errs=0 tokens~519 wall p50=173 p95=219 max=343 prefill p50=119 ms
+warmup 30 [232, 221]
+cands=30 n=40 errs=0 tokens~654 wall p50=209 p95=245 max=276 prefill p50=152 ms
+warmup 100 [487, 501]
+cands=100 n=31 errs=0 tokens~1600 wall p50=488 p95=562 max=626 prefill p50=349 ms

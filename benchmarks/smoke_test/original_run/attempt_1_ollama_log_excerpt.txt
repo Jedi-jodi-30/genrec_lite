@@ -1,0 +1,4 @@
+ggml-cuda.cu:115: CUDA error
+CUDA error: an illegal memory access was encountered
+[GIN] 2026/12/21 - 21:19:59 | 500 |   18.62s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-21T21:20:00.169+05:30 level=ERROR source=llama_server.go:1122 msg="llama-server terminated" error="exit status 0xc0000409" exit.code=3221226505 exit.hex=0xc0000409 exit.ntstatus="The system detected an overrun of a stack-based buffer in this application. This overrun could potentially allow a malicious user to gain control of this application."

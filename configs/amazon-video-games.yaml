@@ -1,0 +1,13 @@
+name: amazon-video-games
+raw_dir: data/raw/amazon_video_games
+out_dir: data/processed/amazon-video-games
+files:
+  Video_Games.csv.gz: https://mcauleylab.ucsd.edu/public_datasets/data/amazon_2023/benchmark/0core/rating_only/Video_Games.csv.gz
+  meta_Video_Games.jsonl.gz: https://mcauleylab.ucsd.edu/public_datasets/data/amazon_2023/raw/meta_categories/meta_Video_Games.jsonl.gz
+seed: 42
+val_quantile: 0.8
+test_quantile: 0.9
+n_candidates: 100
+max_history: 50
+max_requests_per_segment: 5000
+simulate_short_histories: false
